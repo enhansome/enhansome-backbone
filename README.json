@@ -19,7 +19,7 @@
             "open_issues": 64,
             "owner": "jashkenas",
             "repo": "backbone",
-            "stars": 28075,
+            "stars": 28074,
             "topics": []
           },
           "first_seen": "2026-08-28T16:35:32.087Z"
@@ -493,7 +493,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T13:16:04.620Z",
+    "last_updated": "2026-11-30T15:16:11.572Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of resources for backbone.js",
